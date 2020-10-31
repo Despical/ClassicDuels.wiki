@@ -37,7 +37,7 @@ Event name [since] [extra attributes]
 - [CDGameLeaveAttemptEvent](#cdgameleaveattemptevent) [1.0.0]  
 - [CDGameStartEvent](#cdgamestartevent) [1.0.0]
 - [CDGameStopEvent](#cdgamestopevent) [1.0.0]
-- CDRGameStateChangeEvent](#cdgamestatechangeevent) [1.0.0]
+- [CDRGameStateChangeEvent](#cdgamestatechangeevent) [1.0.0]
 - [CDPlayerStatisticChangeEvent](#cdplayerstatisticchangeevent) [1.0.0]
 
 ## TRGameJoinEvent (Cancellable)
