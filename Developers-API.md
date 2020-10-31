@@ -171,19 +171,19 @@ To access sorted statistics HashMap with players you must call it from StatsStor
 
 | Statistic name (enum) | Statistic identifier<br>(string) (for<br>advanced things) | Persistent | Description |
 | :-------------------: | :-------------------------------------------------------: | :--------: | :---------: |
-| Kills | kills | true | Kills <br>amount |
+| KILLS| kills | true | Kills <br>amount |
 | Deaths | deaths | true | Deaths <br>amount |
 | WINS | wins | true | Wins <br>amount |
 | LOSES | loses | true | Loses <br> amount |
 | WIN_STREAK | winstreak | true | Current <br>streak |
 | GAMES_PLAYED | gamesplayed | true | Total games<br>played |
-| LOCAL_DAMAGE_DEALT | local_damage_dealt| false | How much<br>damage dealt |
-| LOCAL_HEALTH_REGEN | local_health_regen | true | Total games<br>played |
-| LOCAL_ACCURATE_HITS| local_accurate_hits| false | In-Game current<br>double jump amount |
-| LOCAL_MISSED_HITS| local_missed_hits | false | In-Game current<br>double jump amount |
-| LOCAL_SHOOTED_ARROWS| local_shooted_arrows | false | In-Game current<br>double jump amount |
-| LOCAL_ACCURATE_ARROWS| local_accurate_arrows | false | In-Game current<br>double jump amount |
-| LOCAL_WON| local_won | false | In-Game current<br>double jump amount |
+| LOCAL_DAMAGE_DEALT | local_damage_dealt| false | How many<br>damage dealt |
+| LOCAL_HEALTH_REGEN | local_health_regen | true | How many<br>health gained |
+| LOCAL_ACCURATE_HITS| local_accurate_hits| false | How many<br>hits accurated |
+| LOCAL_MISSED_HITS| local_missed_hits | false | How many<br>missed hits |
+| LOCAL_SHOOTED_ARROWS| local_shooted_arrows | false | How many<br>arrows shooted |
+| LOCAL_ACCURATE_ARROWS| local_accurate_arrows | false | How many<br>arrows accurated |
+| LOCAL_WON| local_won | false | 1 if player won<br>or -1 if lost |
 
 ## Manipulating player join/leave <br>attempts
 ### Join attempt
