@@ -21,7 +21,7 @@ server is on! The file contains all information about created arenas.
 ### bungee.yml
 
 BungeeCord configuration is there. You must enable bungee support first in<br> **config.yml**. Set **BungeeActivated** to true to enable it.<br>
-![Imgur](https://i.imgur.com/eKe71oa.png)
+![Imgur](https://i.imgur.com/uBGJH9P.png)
 
 ### config.yml
 
@@ -29,7 +29,7 @@ config.yml is very well commented. No need to explain more any part of it.
 
 ##### Part of config.yml
 
-![Imgur](https://i.imgur.com/Tmt3k3p.png)
+![Imgur](https://i.imgur.com/eKe71oa.png)
 
 #### mysql.yml
 Here you can set up MySQL plugin configuration. You need to enable MySQL<br> first in **config.yml**. Set **DatabaseActivated** option to **true**.
