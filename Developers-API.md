@@ -40,7 +40,7 @@ Event name [since] [extra attributes]
 - [CDRGameStateChangeEvent](#cdgamestatechangeevent) [1.0.0]
 - [CDPlayerStatisticChangeEvent](#cdplayerstatisticchangeevent) [1.0.0]
 
-## TRGameJoinEvent (Cancellable)
+## CDGameJoinEvent (Cancellable)
 The event is called when a player is trying to join an arena.
 
 #### Example:
