@@ -18,6 +18,7 @@
 | /cd join<br>[arena] | cd.join.%arena%<br>cd.join.* (all arenas) | Joins specified arena |
 | /cd<br>randomjoin| Requires permission<br>**cd.join.*** to access<br>all arenas| Joins random arena|
 | /cd stats<br>(player) | None | Shows your stats |
+| /cd layout| None | Opens the layout editor.|
 | /cd leave | None | Quits current game. You can<br>disable game quit in config.yml |
 | /cd top<br>[statistic] | None | Shows TOP 10 players<br>of specified statistic |
 
