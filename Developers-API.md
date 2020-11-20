@@ -23,7 +23,7 @@ Maven repository usually contains latest releases, if not, please check in few d
         <dependency>
             <groupId>com.github.Despical</groupId>
             <artifactId>ClassicDuels</artifactId>
-            <version>1.0.0</version>
+            <version>1.0.2</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -141,7 +141,7 @@ The event is called when the player receives a new statistic.
 - [Statistic types](#available-statistic-types)
 
 #### Retrieving online players stats
-You can easily get online players stats using TNT Run API - Stats Storage class.
+You can easily get online players stats using Classic Duels API - Stats Storage class.
 
 #### Example:
 ```java
