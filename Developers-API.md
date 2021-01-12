@@ -23,7 +23,7 @@ Maven repository usually contains latest releases, if not, please check in few d
         <dependency>
             <groupId>com.github.Despical</groupId>
             <artifactId>ClassicDuels</artifactId>
-            <version>1.0.2</version>
+            <version>1.0.3</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -63,7 +63,7 @@ The event is called when the arena starts.
 ```java
   @EventHandler
   public void onGameStart(CDGameStartEvent event){
-    for(Player p : event.getArena().getPlayers()){
+    for (Player p : event.getArena().getPlayers()){
       p.sendMessage("Game has started!");
     }
   }
@@ -91,7 +91,7 @@ The event is called when a game has ended.
 ```java
   @EventHandler
   public void onGameStop(CDGameStopEvent event){
-    for(Player p : event.getArena().getPlayers()){
+    for (Player p : event.getArena().getPlayers()){
       p.sendMessage("Cool game? Maybe play again?");
     }
   }
@@ -107,7 +107,7 @@ The event is called when a game arena state has changed.
   public void onGameStateChange(CDGameStateChangeEvent event){
     ArenaState previous = event.getArena().getArenaState();
     ArenaState current = event.getArenaState();
-    for(Player p : event.getArena().getPlayers()){
+    for (Player p : event.getArena().getPlayers()){
       p.sendMessage("Game state changed from " + previous.getFormattedName() + " to " + current.getFormattedName());
     }
   }
@@ -160,7 +160,7 @@ To access sorted statistics HashMap with players you must call it from StatsStor
         Map<UUID, Integer> statsMap = StatsStorage.getStats(statistic);
         UUID[] uuidsArray = (UUID[]) StatsStorage.getStats(statistic).keySet().toArray();
         
-    for (int i = 0; i < 10; i++){
+        for (int i = 0; i < 10; i++){
             Bukkit.broadcastMessage("#" + i + " UUID: " + uuidsArray[i] + ", stats: " + statsMap.get(uuidsArray[i]));
         }
     }
@@ -183,7 +183,7 @@ To access sorted statistics HashMap with players you must call it from StatsStor
 | LOCAL_MISSED_HITS| local_missed_hits | false | How many<br>missed hits |
 | LOCAL_SHOOTED_ARROWS| local_shooted_arrows | false | How many<br>arrows shooted |
 | LOCAL_ACCURATE_ARROWS| local_accurate_arrows | false | How many<br>arrows accurated |
-| LOCAL_WON| local_won | false | 1 if player won<br>or -1 if lost |
+| LOCAL_WON | local_won | false | 1 if player won<br>or -1 if lost |
 
 ## Manipulating player join/leave <br>attempts
 ### Join attempt
