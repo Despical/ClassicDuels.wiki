@@ -14,7 +14,7 @@
 
 | Command                 | Permissions | Description |
 | :------:                | :---------: | :---------  |
-| /cd arenas | cd.arenas | Joins specified arena |
+| /cd arenas | cd.arenas | Opens a gui that filled with<br> current arenas to join |
 | /cd join<br>[arena] | cd.join.%arena%<br>cd.join.* (all arenas) | Joins specified arena |
 | /cd<br>randomjoin| Requires permission<br>**cd.join.*** to access<br>all arenas| Joins random arena|
 | /cd stats<br>(player) | None | Shows your stats |
@@ -39,5 +39,7 @@
 Basic premissions are default permissions for games. Default permissions can be found<br> in **config.yml**
 ```yaml
 Basic-Permissions:
+  # <arena> represents arena name (NOT MAP NAME), for example: 'cd.join.CD02'
+  # use 'cd.join.*' to enable access to all arenas
   Join-Permission: "cd.join.<arena>"
 ```
