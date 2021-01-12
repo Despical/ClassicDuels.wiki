@@ -8,7 +8,7 @@
 
 **Classic Duels** plugin **SHOULD BE RUN** on a separate world when using it on<br> multi-mode servers like Factions, Survival, SkyBlock etc.
 
-#### What TNT Run modifies in the world:
+#### What Classic Duels modifies in the world:
 - Visibility of players in the world
 - Might not be compatible with other minigames (game behavior may broke)
 
@@ -42,4 +42,5 @@ To disable this go to **server.properties** and change **spawn-protection** valu
 | %opponent% | Player's opponent | None |
 | %opponent_health% | Opponent's health of player | None |
 | %win_streak% | Player's current streak | None |
+| %opponent_direction% | Opponent's direction as directional arrows | None |
 | [All PlaceholderAPI<br>placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) | Every placeholder supported by PAPI | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) |
